@@ -1,0 +1,21 @@
+{
+  "corpus": "bioasq",
+  "started_at": "2026-08-13T03:27:31.208798+00:00",
+  "finished_at": "2026-08-13T03:30:10.404043+00:00",
+  "total_passages": 27972,
+  "total_chunks": 30850,
+  "total_upserted": 30850,
+  "vector_store_total": 30850,
+  "bm25_entries": 30850,
+  "elapsed_seconds": 159.2,
+  "per_dataset": [
+    {
+      "dataset": "bioasq",
+      "passages_loaded": 27972,
+      "passages_skipped": 0,
+      "chunks_created": 30850,
+      "chunks_upserted": 30850
+    }
+  ],
+  "dry_run": false
+}
